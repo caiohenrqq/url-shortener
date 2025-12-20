@@ -1,3 +1,7 @@
+## url-shortener
+### A application that maps long URLs to short, unique 6-character codes.
+Built with Java Spring Boot (Web, JPA) and React.
+
 ![Recording 2025-12-20 at 18 55 24](https://github.com/user-attachments/assets/094e42ae-520a-4ada-9970-57230f3e1d9b)
 
 <img width="1536" height="549" alt="{5C316273-7F37-4CB1-93F4-1646A3648D5A}" src="https://github.com/user-attachments/assets/05c28992-5931-4017-9f38-a58f4559d47f" />
