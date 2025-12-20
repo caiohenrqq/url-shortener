@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>urlEntity-shortener</artifactId>
+	<artifactId>url-shortener</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>urlEntity-shortener</name>
+	<name>url-shortener</name>
 	<description>url-shortener</description>
 	<url/>
 	<licenses>
