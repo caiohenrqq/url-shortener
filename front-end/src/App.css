@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap");
+
+:root {
+	--bg-color: #0a0a0a;
+	--terminal-bg: #000000;
+	--text-primary: #e5e5e5;
+	--text-muted: #666666;
+	--accent: #22c55e;
+	--error: #ef4444;
+	--purple: #c084fc;
+	--border: #333333;
+}
+
+body {
+	margin: 0;
+	font-family: "Fira Code", monospace;
+	background-color: var(--bg-color);
+	color: var(--text-primary);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	-webkit-font-smoothing: none;
+}
+
+.terminal-window {
+	width: 100%;
+	max-width: 650px;
+	background-color: var(--terminal-bg);
+	border: 1px solid var(--border);
+	padding: 0;
+	box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.terminal-header {
+	background: #1a1a1a;
+	padding: 0.5rem 1rem;
+	border-bottom: 1px solid var(--border);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 0.8rem;
+	color: var(--text-muted);
+	user-select: none;
+}
+
+.window-controls {
+	display: flex;
+	gap: 8px;
+}
+
+.header-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+}
+.red {
+	background: #ff5f56;
+}
+.yellow {
+	background: #ffbd2e;
+}
+.green {
+	background: #27c93f;
+}
+
+.terminal-body {
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.intro-text {
+	color: var(--text-muted);
+}
+
+.terminal-form {
+	width: 100%;
+}
+
+.command-line {
+	display: flex;
+	align-items: baseline;
+	gap: 0.75rem;
+	font-size: 1rem;
+}
+
+.prompt {
+	color: var(--accent);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.prompt-cmd {
+	color: var(--purple);
+}
+
+.terminal-input {
+	background: transparent;
+	border: none;
+	color: var(--text-primary);
+	font-family: inherit;
+	font-size: 1rem;
+	flex: 1;
+	outline: none;
+	caret-color: var(--accent);
+}
+
+.terminal-input::placeholder {
+	color: var(--text-muted);
+	opacity: 0.5;
+}
+
+.hidden-submit {
+	display: none;
+}
+
+.output-area {
+	margin-top: 1rem;
+	border-top: 1px dashed var(--border);
+	padding-top: 1.5rem;
+}
+
+.log-entry {
+	display: flex;
+	gap: 1rem;
+	font-size: 0.9rem;
+	line-height: 1.6;
+}
+
+.timestamp {
+	color: var(--text-muted);
+}
+
+.timestamp.error {
+	color: var(--error);
+}
+
+.timestamp.success {
+	color: var(--accent);
+}
+
+.success-msg {
+	color: var(--text-primary);
+}
+
+.error-msg {
+	color: var(--error);
+}
+
+.result-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.result-link {
+	color: var(--accent);
+	text-decoration: none;
+	border-bottom: 1px solid transparent;
+	transition: border-color 0.2s;
+}
+
+.result-link:hover {
+	border-bottom-color: var(--accent);
+}
+
+.loading-cursor::after {
+	content: "█";
+	animation: blink 1s step-end infinite;
+	color: var(--accent);
+	margin-left: 5px;
+}
+
+@keyframes blink {
+	0%,
+	100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0;
+	}
+}
